@@ -1,4 +1,8 @@
-package software.ulpgc.kata5.application;
+package software.ulpgc.kata5.application.remote;
+
+import software.ulpgc.kata5.application.Dekstop;
+import software.ulpgc.kata5.application.MovieDeserializer;
+import software.ulpgc.kata5.application.RemoteStore;
 
 import java.io.IOException;
 

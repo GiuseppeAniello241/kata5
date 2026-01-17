@@ -5,7 +5,7 @@ import software.ulpgc.kata5.architecture.model.Movie;
 public class MovieDeserializer {
 
 
-    static Movie fromTsv(String str) {
+    public static Movie fromTsv(String str) {
         return fromTsv(str.split("\t"));
     }
 
